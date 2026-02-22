@@ -1,0 +1,15 @@
+# Ignore any coverage files
+c.out
+coverage.html
+
+# Ignore any built binaries ensureing
+kava-bridged
+!kava-bridged/
+kava-relayer
+!kava-relayer/
+
+contrib/devnet/geth/data/geth
+
+.DS_Store
+
+.vscode/
